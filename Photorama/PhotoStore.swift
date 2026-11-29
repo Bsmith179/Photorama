@@ -34,4 +34,14 @@ class PhotoStore {
         }
         task.resume()
     }
+    
+    private func processPhotosRequest(data: Data?,
+                                      error: Error?) -> Result<[Photo], Error> {
+        guard let jsonData = data else {
+            return .failure(error!)
+        }
+
+        return FlickrAPI.photos(fromJSON: jsonData)
+    }
+
 }
