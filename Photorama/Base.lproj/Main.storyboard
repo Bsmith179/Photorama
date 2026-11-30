@@ -23,14 +23,37 @@
                             <inset key="sectionInset" minX="2" minY="2" maxX="2" maxY="2"/>
                         </collectionViewFlowLayout>
                         <cells>
-                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="PhotoCollectionViewCell" id="Z88-GD-9qd">
+                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="PhotoCollectionViewCell" id="Z88-GD-9qd" customClass="PhotoCollectionViewCell" customModule="Photorama" customModuleProvider="target">
                                 <rect key="frame" x="2" y="2" width="90" height="90"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="8xV-PQ-bcb">
                                     <rect key="frame" x="0.0" y="0.0" width="90" height="90"/>
                                     <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="wyg-4n-w9Z">
+                                            <rect key="frame" x="0.0" y="0.0" width="90" height="90"/>
+                                        </imageView>
+                                        <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="mOe-a9-4uR">
+                                            <rect key="frame" x="35" y="35" width="20" height="20"/>
+                                            <color key="color" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </activityIndicatorView>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstAttribute="bottom" secondItem="mOe-a9-4uR" secondAttribute="bottom" constant="35" id="0KL-yW-tgg"/>
+                                        <constraint firstAttribute="trailing" secondItem="wyg-4n-w9Z" secondAttribute="trailing" id="Eey-A9-wJC"/>
+                                        <constraint firstAttribute="bottom" secondItem="wyg-4n-w9Z" secondAttribute="bottom" id="TiM-Ix-zyJ"/>
+                                        <constraint firstAttribute="trailing" secondItem="mOe-a9-4uR" secondAttribute="trailing" constant="35" id="c2F-iI-pDq"/>
+                                        <constraint firstItem="mOe-a9-4uR" firstAttribute="leading" secondItem="8xV-PQ-bcb" secondAttribute="leading" constant="35" id="fUj-x0-JTC"/>
+                                        <constraint firstItem="mOe-a9-4uR" firstAttribute="top" secondItem="8xV-PQ-bcb" secondAttribute="top" constant="35" id="hD6-Z2-LB9"/>
+                                        <constraint firstItem="wyg-4n-w9Z" firstAttribute="leading" secondItem="8xV-PQ-bcb" secondAttribute="leading" id="l0R-Bu-nxL"/>
+                                        <constraint firstItem="wyg-4n-w9Z" firstAttribute="top" secondItem="8xV-PQ-bcb" secondAttribute="top" id="qhT-0B-oyP"/>
+                                    </constraints>
                                 </collectionViewCellContentView>
                                 <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <connections>
+                                    <outlet property="imageView" destination="wyg-4n-w9Z" id="SAa-Po-zZC"/>
+                                    <outlet property="spinner" destination="mOe-a9-4uR" id="OaP-O9-sqf"/>
+                                </connections>
                             </collectionViewCell>
                         </cells>
                     </collectionView>
