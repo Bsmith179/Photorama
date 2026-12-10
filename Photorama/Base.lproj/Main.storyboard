@@ -76,17 +76,26 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="DSD-9L-5p4">
-                                <rect key="frame" x="0.0" y="113" width="393" height="705"/>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="249" translatesAutoresizingMaskIntoConstraints="NO" id="DSD-9L-5p4">
+                                <rect key="frame" x="0.0" y="113" width="393" height="661"/>
                             </imageView>
+                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="INx-Xk-0mc">
+                                <rect key="frame" x="0.0" y="774" width="393" height="44"/>
+                                <items>
+                                    <barButtonItem title="Tags" id="YUX-ws-k0Q"/>
+                                </items>
+                            </toolbar>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="iEq-mu-RyJ"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="DSD-9L-5p4" firstAttribute="top" secondItem="iEq-mu-RyJ" secondAttribute="top" id="bMo-4V-BzJ"/>
-                            <constraint firstItem="iEq-mu-RyJ" firstAttribute="trailing" secondItem="DSD-9L-5p4" secondAttribute="trailing" id="gsK-72-6aY"/>
-                            <constraint firstItem="DSD-9L-5p4" firstAttribute="leading" secondItem="iEq-mu-RyJ" secondAttribute="leading" id="jqK-tL-Y0a"/>
-                            <constraint firstItem="iEq-mu-RyJ" firstAttribute="bottom" secondItem="DSD-9L-5p4" secondAttribute="bottom" id="pbZ-qA-loY"/>
+                            <constraint firstItem="DSD-9L-5p4" firstAttribute="bottom" secondItem="INx-Xk-0mc" secondAttribute="top" id="FQK-xv-hq7"/>
+                            <constraint firstItem="DSD-9L-5p4" firstAttribute="trailing" secondItem="INx-Xk-0mc" secondAttribute="trailing" id="Ftv-cB-yx2"/>
+                            <constraint firstItem="INx-Xk-0mc" firstAttribute="leading" secondItem="iEq-mu-RyJ" secondAttribute="leading" id="NAB-as-efY"/>
+                            <constraint firstItem="DSD-9L-5p4" firstAttribute="top" secondItem="iEq-mu-RyJ" secondAttribute="top" id="P2f-fK-jWn"/>
+                            <constraint firstItem="INx-Xk-0mc" firstAttribute="trailing" secondItem="iEq-mu-RyJ" secondAttribute="trailing" id="WFB-yO-z2O"/>
+                            <constraint firstItem="INx-Xk-0mc" firstAttribute="bottom" secondItem="iEq-mu-RyJ" secondAttribute="bottom" id="YpY-Zs-ZML"/>
+                            <constraint firstItem="DSD-9L-5p4" firstAttribute="leading" secondItem="INx-Xk-0mc" secondAttribute="leading" id="o7R-hf-4oe"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="6K3-ko-6kH"/>
