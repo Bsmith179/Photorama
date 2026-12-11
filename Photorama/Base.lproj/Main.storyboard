@@ -82,7 +82,11 @@
                             <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="INx-Xk-0mc">
                                 <rect key="frame" x="0.0" y="774" width="393" height="44"/>
                                 <items>
-                                    <barButtonItem title="Tags" id="YUX-ws-k0Q"/>
+                                    <barButtonItem title="Tags" id="YUX-ws-k0Q">
+                                        <connections>
+                                            <segue destination="Vnk-w0-Lu8" kind="presentation" identifier="showTags" id="WpJ-2a-eh5"/>
+                                        </connections>
+                                    </barButtonItem>
                                 </items>
                             </toolbar>
                         </subviews>
@@ -106,6 +110,71 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="c5o-Bu-fDm" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="1514" y="106"/>
+        </scene>
+        <!--Tags-->
+        <scene sceneID="6mj-FY-IHh">
+            <objects>
+                <tableViewController id="bsX-7E-WJq" customClass="TagsViewController" customModule="Photorama" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" id="Lzf-9s-ZnM">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="UITableViewCell" textLabel="e7L-HF-JbU" style="IBUITableViewCellStyleDefault" id="HdZ-Gu-myu">
+                                <rect key="frame" x="0.0" y="50" width="393" height="51"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="HdZ-Gu-myu" id="f3c-MM-ecC">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="51"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="e7L-HF-JbU">
+                                            <rect key="frame" x="20" y="0.0" width="357" height="51"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                </tableViewCellContentView>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="bsX-7E-WJq" id="WZ9-O1-fF1"/>
+                            <outlet property="delegate" destination="bsX-7E-WJq" id="3Uh-5r-uYC"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="Tags" id="NFy-me-8vg" userLabel="Tags">
+                        <barButtonItem key="leftBarButtonItem" style="done" systemItem="done" id="br9-J3-VF8">
+                            <connections>
+                                <action selector="done:" destination="bsX-7E-WJq" id="Ufb-Px-8Zz"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="HYf-qC-nxS">
+                            <connections>
+                                <action selector="addNewTag:" destination="bsX-7E-WJq" id="6Wa-4s-r88"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="EUD-3h-mqR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3106" y="106"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="HsI-Lh-xJc">
+            <objects>
+                <navigationController id="Vnk-w0-Lu8" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="p7s-h7-XLO">
+                        <rect key="frame" x="0.0" y="16" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="bsX-7E-WJq" kind="relationship" relationship="rootViewController" id="Uwn-0Z-kLw"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="oZG-UE-WWg" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2292" y="106"/>
         </scene>
         <!--Navigation Controller-->
         <scene sceneID="IcY-1F-thp">

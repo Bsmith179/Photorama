@@ -26,6 +26,14 @@ class TagsViewController: UITableViewController {
         updateTags()
     }
     
+    @IBAction func done(_ sender: UIBarButtonItem) {
+        presentingViewController?.dismiss(animated: true)
+    }
+    
+    @IBAction func addNewTag(_ sender: UIBarButtonItem) {
+
+    }
+    
     private func updateTags() {
         store.fetchAllTags {
             (tagsResult) in
